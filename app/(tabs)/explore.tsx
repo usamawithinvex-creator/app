@@ -168,6 +168,7 @@ const styles = StyleSheet.create({
     borderBottomLeftRadius: 25,
     borderBottomRightRadius: 25,
     flexDirection: "row",
+    
     justifyContent: "space-between",
     alignItems: "center",
   },
